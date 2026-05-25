@@ -46,7 +46,8 @@ class ExpenseBase(SQLModel):
 
 
 class QuoteBase(SQLModel):
-    estado: str = "Borrador"  # Borrador, Enviada, Aceptada, Rechazada
+    estado: str = "Borrador"  # Borrador, Enviada, Aceptada, Rechazada, Pendiente, Cobranza Requerida, Sustituida
+    # Estados cobrables (incluyen deuda pendiente): Pendiente, Cobranza Requerida
     cliente_id: Optional[int] = Field(default=None, foreign_key="customer.id")
 
     # Contabilidad e Impuestos

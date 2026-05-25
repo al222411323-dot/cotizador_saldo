@@ -34,7 +34,6 @@ ENV/
 
 # Database
 data/*
-!data/database.db
 *.sqlite
 *.sqlite3
 
